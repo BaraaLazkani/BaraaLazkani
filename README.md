@@ -11,7 +11,7 @@ Sole author · *International Journal of Control, Automation, and Systems* · ac
 Proves stability for any learned policy whose gains stay within set limits. In simulation, on unseen targets, the best learned policy had a median task error of 288, against 445 for the best fixed gains tested and 633 for the earlier neural-network method.
 
 **Machine Learning and Tabular Foundation Models for Aerosol Optical Depth Estimation From Sentinel-2 L1C Imagery Over the Middle East: Within-Region Skill and the Spatial Generalization Gap**<br>
-With Modar Ibrahim, equal contribution · *Earth and Space Science* (AGU) · accepted November 2026 · [Code](https://github.com/DualMind-Lab/middle_east_AOD_estimation) · [Dataset](https://doi.org/10.57967/hf/11249)<br>
+With Modar Ibrahim, equal contribution · *Earth and Space Science* (AGU) · published December 2026 · [Paper](https://doi.org/10.1029/2026EA005451) · [Code](https://github.com/DualMind-Lab/middle_east_AOD_estimation) · [Dataset](https://doi.org/10.57967/hf/11249)<br>
 Compares ten models on 6,183 satellite images. The best was accurate at known stations, but every model's error rose 2–4 times at unseen ones.
 
 ## Projects
